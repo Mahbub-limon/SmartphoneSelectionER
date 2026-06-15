@@ -19,10 +19,10 @@
 
             $.each(data.smartphones, function (index, phone) {
                 var rankBadge = '';
-                if (phone.rank === 1) rankBadge = '<span class="badge badge-gold">🥇 ' + phone.rank + '</span>';
-                else if (phone.rank === 2) rankBadge = '<span class="badge badge-silver">🥈 ' + phone.rank + '</span>';
-                else if (phone.rank === 3) rankBadge = '<span class="badge badge-bronze">🥉 ' + phone.rank + '</span>';
-                else rankBadge = '<span>#' + phone.rank + '</span>';
+                if (phone.rank === 1) rankBadge = '<span class=" "> ' + phone.rank + '</span>';
+                else if (phone.rank === 2) rankBadge = '<span class=" "> ' + phone.rank + '</span>';
+                else if (phone.rank === 3) rankBadge = '<span class=" "> ' + phone.rank + '</span>';
+                else rankBadge = '<span>' + phone.rank + '</span>';
 
                 var row = '<tr>' +
                     '<td style="text-align:center">' + rankBadge + '</td>' +
